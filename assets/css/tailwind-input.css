@@ -36,5 +36,5 @@
 }
 
 @utility button-base {
-  @apply bg-proyectar-main text-white;
+  @apply bg-pulse-700 text-ether-50 px-10 py-3 rounded-3xl hover:bg-pulse-900 transition ease-in duration-200 hover:-translate-y-2;
 }
