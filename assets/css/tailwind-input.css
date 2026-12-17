@@ -1,0 +1,6 @@
+@import "tailwindcss" source(none);
+@source "../../";
+
+@theme {
+  --color-proyectar-main: #61b0bc;
+}
