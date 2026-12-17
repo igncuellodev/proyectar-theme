@@ -2,5 +2,39 @@
 @source "../../";
 
 @theme {
+  --color-core-50: #e9ebed;
+  --color-core-100: #bbc1c6;
+  --color-core-200: #9aa3aa;
+  --color-core-300: #6c7983;
+  --color-core-400: #505f6b;
+  --color-core-500: #243746;
+  --color-core-600: #213240;
+  --color-core-700: #1a2732;
+  --color-core-800: #141e27;
+  --color-core-900: #0f171d;
+  --color-pulse-50: #eff7f8;
+  --color-pulse-100: #cee7ea;
+  --color-pulse-200: #b6dbe0;
+  --color-pulse-300: #95cad2;
+  --color-pulse-400: #81c0c9;
+  --color-pulse-500: #61b0bc;
+  --color-pulse-600: #58a0ab;
+  --color-pulse-700: #457d85;
+  --color-pulse-800: #356167;
+  --color-pulse-900: #294a4f;
+  --color-ether-50: #fefefe;
+  --color-ether-100: #fbfcfc;
+  --color-ether-200: #f9fbfb;
+  --color-ether-300: #f6f9f9;
+  --color-ether-400: #f5f8f8;
+  --color-ether-500: #f2f6f6;
+  --color-ether-600: #dce0e0;
+  --color-ether-700: #acafaf;
+  --color-ether-800: #858787;
+  --color-ether-900: #666767;
   --color-proyectar-main: #61b0bc;
+}
+
+@utility button-base {
+  @apply bg-proyectar-main text-white;
 }
