@@ -56,11 +56,82 @@ get_template_part(
 
 <section class="h-157.5 w-full bg-zinc-900 mt-32 flex justify-center items-center flex-col">
         <div class="max-w-183 w-full flex flex-col items-center gap-8">
-           <h2 class="text-5xl text-center text-ether-500 font-semibold">Cuando cada parte encuentra su dirección, todo fluye</h2>
+           <h2 class="text-5xl text-center text-ether-500 font-semibold leading-16">Cuando cada parte encuentra su dirección, <span class="text-pulse-500">todo fluye</span></h2> 
            <p class="text-center text-lg text-ether-500">La eficiencia de una empresa depende de cómo se conectan sus procesos, personas e información. Integrarlos permite reducir fricciones, mejorar la visibilidad y lograr una gestión más ágil y ordenada.</p>
         </div>
 
 </section>
+
+
+<section class="w-full  mt-32 min-h-350 flex flex-col items-center">
+
+<div class="max-w-230 w-full flex flex-col items-center gap-8">
+           <h2 class="text-5xl text-center text-core-500 font-semibold leading-16">Soluciones que <span class="text-pulse-500">impulsan</span> tu negocio.</h2>
+           <p class="text-center text-lg text-core-500">La eficiencia de una empresa depende de cómo se conectan sus procesos, personas e información. Integrarlos permite reducir fricciones, mejorar la visibilidad y lograr una gestión más ágil y ordenada.</p>
+</div>
+
+<div class="max-w-360 w-full grid grid-cols-2 mt-20 gap-6">
+        <?php 
+        get_template_part(
+                'template-parts/components/cards/service-card', null,
+                [
+                   'icon-url' => get_template_directory_uri() . '/assets/images/svg/implementacion-icon.svg',
+                   'card-title' => 'Implementación SAP Business One para pymes',
+                   'card-description' => 'Integramos las áreas de tu empresa en un sistema de gestión que te permite organizar procesos y mejorar el control.',
+                   'dark' => TRUE,
+                ]
+        )
+        ?>
+
+
+        <?php 
+        get_template_part(
+                'template-parts/components/cards/service-card', null,
+                [
+                   'icon-url' => get_template_directory_uri() . '/assets/images/svg/implementacion-icon.svg',
+                   'card-title' => 'Consultoría y soporte SAP Business One',
+                   'card-description' => 'Optimiza tu ERP y asegura la continuidad de tu operación',
+                   'dark' => FALSE,
+                ]
+        )
+        ?>
+
+          <?php 
+        get_template_part(
+                'template-parts/components/cards/service-card', null,
+                [
+                   'icon-url' => get_template_directory_uri() . '/assets/images/svg/implementacion-icon.svg',
+                   'card-title' => 'Juan',
+                   'card-description' => 'Optimiza tu ERP y asegura la continuidad de tu operación',
+                   'dark' => TRUE,
+                ]
+        )
+        ?>
+
+
+        <?php 
+        get_template_part(
+                'template-parts/components/cards/service-card', null,
+                [  
+                   'icon-url' => get_template_directory_uri() . '/assets/images/svg/implementacion-icon.svg',
+                   'card-title' => 'Juan',
+                   'dark' => FALSE,
+                ]
+        )
+        ?>
+
+
+
+
+      
+
+
+</div>
+
+</section>
+
+
+
 
 
 
