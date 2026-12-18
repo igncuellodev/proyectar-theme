@@ -1,10 +1,10 @@
 <?php get_header(); ?>
 
-<main class="w-full">
+<main class="w-full flex flex-col items-center justify-center">
 
 <?php
 get_template_part(
-    'template-parts/components/hero-section',
+    'template-parts/components/sections/hero-section',
     null,
     [
         'title' => 'Consultoría SAP Business One para empresas.',
@@ -18,6 +18,52 @@ get_template_part(
     ]
 );
 ?>
+
+
+
+<section class="max-w-360 w-full mt-32">
+        <div class="flex flex-col justify-center items-center gap-6">
+                <h2 class="text-5xl text-center font-semibold text-core-500">Más experiencia. <span class="text-pulse-500">Mejores decisiones.</span></h2>
+                <p class="text-xl text-center w-175 text-core-300 leading-10">Conocemos los desafíos de la gestión empresarial y aportamos soluciones SAP Business One adaptadas a cada etapa de tu negocio.</p>
+        </div>
+
+        <div class="grid grid-cols-3 mt-20 gap-6">
+                <?php 
+                get_template_part(
+                        'template-parts/components/cards/metric-card', null,
+
+                        ['metric' => '360°','description' => 'Visión integral de tu operación con soluciones de implementación, soporte y evolución de SAP Business One.']
+                )?>
+                 <?php 
+                get_template_part(
+                        'template-parts/components/cards/metric-card', null,
+
+                        ['metric' => '+13','description' => 'De trayectoria en consultoría SAP B1 y 6 años acompañando a empresas en sus desafíos tecnológicos.', 'span-content' => 'años']
+                )?>
+
+                <?php 
+                get_template_part(
+                        'template-parts/components/cards/metric-card', null,
+
+                        ['metric' => '2','description' => 'Presencia en Chile y Colombia.', 'span-content' => 'países']
+                )?>
+
+        
+        </div>
+
+</section>
+
+
+<section class="h-157.5 w-full bg-zinc-900 mt-32 flex justify-center items-center flex-col">
+        <div class="max-w-183 w-full flex flex-col items-center gap-8">
+           <h2 class="text-5xl text-center text-ether-500 font-semibold">Cuando cada parte encuentra su dirección, todo fluye</h2>
+           <p class="text-center text-lg text-ether-500">La eficiencia de una empresa depende de cómo se conectan sus procesos, personas e información. Integrarlos permite reducir fricciones, mejorar la visibilidad y lograr una gestión más ágil y ordenada.</p>
+        </div>
+
+</section>
+
+
+
       
 
 

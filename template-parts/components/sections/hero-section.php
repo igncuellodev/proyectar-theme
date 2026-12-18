@@ -59,7 +59,7 @@ $sap_image = $args['sap_image'] ?? '';
             <div class="flex mt-20 text-ether-50 gap-6 items-center">
                 <img src=<?= esc_url($sap_image); ?> alt="">
                 <span class="bg-pulse-500 w-px h-full"></span> 
-                <p class="w-[195px]">Consultoría técnica para empresas en crecimiento</p>
+                <p class="w-48.75">Consultoría técnica para empresas en crecimiento</p>
         </div>
 
         <?php endif ?>    
