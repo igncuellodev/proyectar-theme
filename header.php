@@ -10,7 +10,7 @@
 
 
 <header class="w-full flex justify-center items-center fixed top-12">
-    <nav class="max-w-[800px] border border-core-50 flex justify-between items-center w-full rounded-full p-2 bg-white">
+    <nav class="max-w-200 border border-core-50 flex justify-between items-center w-full rounded-full p-2 bg-white">
         <a href="/"><img src=<?php echo esc_url(get_theme_file_uri("assets/images/svg/proyectar-logo.svg")) ?> width="120" alt="Proyectar logo"></a>
         <ul class="m-0 flex list-none items-center gap-6 p-0 [&>li]:flex [&>li]:items-center [&>li>a]:inline-flex [&>li>a]:items-center">
             <li><a class="text-[14px]" href="/">Inicio</a></li>
