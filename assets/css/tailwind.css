@@ -9,6 +9,7 @@
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
     --color-blue-500: oklch(62.3% 0.214 259.815);
+    --color-gray-200: oklch(92.8% 0.006 264.531);
     --color-white: #fff;
     --spacing: 0.25rem;
     --container-xl: 36rem;
@@ -46,9 +47,12 @@
     --color-core-200: #9aa3aa;
     --color-core-500: #243746;
     --color-core-900: #0f171d;
+    --color-pulse-500: #61b0bc;
     --color-pulse-700: #457d85;
     --color-pulse-900: #294a4f;
     --color-ether-50: #fefefe;
+    --color-ether-500: #f2f6f6;
+    --color-ether-600: #dce0e0;
   }
 }
 @layer base {
@@ -242,8 +246,17 @@
   .mt-6 {
     margin-top: calc(var(--spacing) * 6);
   }
+  .mt-8 {
+    margin-top: calc(var(--spacing) * 8);
+  }
+  .mt-10 {
+    margin-top: calc(var(--spacing) * 10);
+  }
   .mt-20 {
     margin-top: calc(var(--spacing) * 20);
+  }
+  .block {
+    display: block;
   }
   .flex {
     display: flex;
@@ -259,6 +272,12 @@
   }
   .table {
     display: table;
+  }
+  .h-10 {
+    height: calc(var(--spacing) * 10);
+  }
+  .h-30 {
+    height: calc(var(--spacing) * 30);
   }
   .h-80 {
     height: calc(var(--spacing) * 80);
@@ -278,8 +297,32 @@
   .min-h-screen {
     min-height: 100vh;
   }
+  .w-1 {
+    width: calc(var(--spacing) * 1);
+  }
+  .w-182 {
+    width: calc(var(--spacing) * 182);
+  }
+  .w-182\.5 {
+    width: calc(var(--spacing) * 182.5);
+  }
+  .w-200 {
+    width: calc(var(--spacing) * 200);
+  }
+  .w-220 {
+    width: calc(var(--spacing) * 220);
+  }
   .w-235 {
     width: calc(var(--spacing) * 235);
+  }
+  .w-\[195px\] {
+    width: 195px;
+  }
+  .w-\[730px\] {
+    width: 730px;
+  }
+  .w-\[940\] {
+    width: 940;
   }
   .w-\[940px\] {
     width: 940px;
@@ -293,11 +336,20 @@
   .w-full {
     width: 100%;
   }
+  .w-px {
+    width: 1px;
+  }
   .max-w-7xl {
     max-width: var(--container-7xl);
   }
   .max-w-120 {
     max-width: calc(var(--spacing) * 120);
+  }
+  .max-w-182 {
+    max-width: calc(var(--spacing) * 182);
+  }
+  .max-w-182\.5 {
+    max-width: calc(var(--spacing) * 182.5);
   }
   .max-w-200 {
     max-width: calc(var(--spacing) * 200);
@@ -369,6 +421,9 @@
   .justify-center {
     justify-content: center;
   }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
+  }
   .gap-6 {
     gap: calc(var(--spacing) * 6);
   }
@@ -396,6 +451,15 @@
   }
   .bg-blue-500 {
     background-color: var(--color-blue-500);
+  }
+  .bg-ether-50 {
+    background-color: var(--color-ether-50);
+  }
+  .bg-ether-500 {
+    background-color: var(--color-ether-500);
+  }
+  .bg-pulse-500 {
+    background-color: var(--color-pulse-500);
   }
   .bg-pulse-700 {
     background-color: var(--color-pulse-700);
@@ -442,9 +506,17 @@
   .py-20 {
     padding-block: calc(var(--spacing) * 20);
   }
+  .text-2xl {
+    font-size: var(--text-2xl);
+    line-height: var(--tw-leading, var(--text-2xl--line-height));
+  }
   .text-5xl {
     font-size: var(--text-5xl);
     line-height: var(--tw-leading, var(--text-5xl--line-height));
+  }
+  .text-6xl {
+    font-size: var(--text-6xl);
+    line-height: var(--tw-leading, var(--text-6xl--line-height));
   }
   .text-xl {
     font-size: var(--text-xl);
@@ -452,6 +524,22 @@
   }
   .text-\[14px\] {
     font-size: 14px;
+  }
+  .leading-10 {
+    --tw-leading: calc(var(--spacing) * 10);
+    line-height: calc(var(--spacing) * 10);
+  }
+  .leading-15 {
+    --tw-leading: calc(var(--spacing) * 15);
+    line-height: calc(var(--spacing) * 15);
+  }
+  .leading-18 {
+    --tw-leading: calc(var(--spacing) * 18);
+    line-height: calc(var(--spacing) * 18);
+  }
+  .leading-20 {
+    --tw-leading: calc(var(--spacing) * 20);
+    line-height: calc(var(--spacing) * 20);
   }
   .leading-relaxed {
     --tw-leading: var(--leading-relaxed);
@@ -469,6 +557,15 @@
   }
   .text-ether-50 {
     color: var(--color-ether-50);
+  }
+  .text-ether-500 {
+    color: var(--color-ether-500);
+  }
+  .text-ether-600 {
+    color: var(--color-ether-600);
+  }
+  .text-gray-200 {
+    color: var(--color-gray-200);
   }
   .text-pulse-700 {
     color: var(--color-pulse-700);

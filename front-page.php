@@ -8,10 +8,13 @@ get_template_part(
     null,
     [
         'title' => 'Consultoría SAP Business One para empresas.',
-        'description' => 'Creamos experiencias digitales modernas.',
-        'button_text' => 'Ver proyectos',
+        'description' => 'Implementación, soporte y optimización de tu ERP, con atención especializada en Chile y Colombia.',
+        'button_text' => 'Ya utilizo SAP B1',
         'button_url' => '/proyectos',
-        'image_url' => get_template_directory_uri() . '/assets/images/webp/hero-image.webp'
+        'button_text_2' => 'Quiero implementar SAP B1',
+        'button_url2' => '/servcios',
+        'image_url' => get_template_directory_uri() . '/assets/images/webp/hero-image.webp',
+        'sap_image' => get_template_directory_uri() . '/assets/images/svg/image-sap.svg'
     ]
 );
 ?>
